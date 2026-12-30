@@ -1,0 +1,32 @@
+{
+  "checked": "2026-12-30",
+  "r2": {
+    "source": "https://developers.cloudflare.com/r2/pricing/",
+    "note": "Standard storage is 0.015 until 2027-03-15 for pay-as-you-go subscriptions that started before 2027-01-01",
+    "standard": { "storage_gb": 0.0185, "class_a_million": 4.5, "class_b_million": 0.36, "retrieval_gb": 0 },
+    "infrequent": { "storage_gb": 0.01, "class_a_million": 9.0, "class_b_million": 0.9, "retrieval_gb": 0.01 },
+    "free": { "storage_gb": 10, "class_a": 1000000, "class_b": 10000000 }
+  },
+  "s3": {
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+    "region": "us-east-1",
+    "standard": { "storage_gib": 0.023, "put": 0.000005, "get": 0.0000004 },
+    "standard_ia": { "storage_gib": 0.0125, "put": 0.00001, "get": 0.000001, "retrieval_gib": 0.01 },
+    "deep_archive": { "storage_gib": 0.00099, "put": 0.00005, "part": 0.000005, "bulk_retrieval_gib": 0.0025 }
+  },
+  "aws_egress": {
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/us-east-1/index.json",
+    "free_gib": 100,
+    "tiers": [[10240, 0.09], [40960, 0.085], [102400, 0.07], [null, 0.05]]
+  },
+  "cloudfront": {
+    "source": "https://aws.amazon.com/cloudfront/pricing/",
+    "payg": { "free_gib": 1024, "free_requests": 10000000, "https_request": 0.000001, "tiers": [[9216, 0.085], [40960, 0.08], [102400, 0.06], [null, 0.04]] },
+    "plans": {
+      "Free": { "usd": 0, "requests": 1000000, "gb": 100, "s3_credit_gb": 5 },
+      "Pro": { "usd": 15, "requests": 10000000, "gb": 50000, "s3_credit_gb": 50 },
+      "Business": { "usd": 200, "requests": 125000000, "gb": 50000, "s3_credit_gb": 1000 }
+    }
+  },
+  "nat_gateway": { "source": "https://aws.amazon.com/vpc/pricing/", "per_gb": 0.045 }
+}

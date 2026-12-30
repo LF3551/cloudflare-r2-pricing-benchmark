@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Cloudflare R2 Pricing: What You Pay, What Is Free and Where S3 Costs Less — Reproducible Benchmark (cloudflare-r2-pricing-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/cloudflare-r2-pricing-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/cloud/cloudflare-r2-vs-s3-egress-costs-2026"
+license: MIT
+date-released: "2026-12-30"
+preferred-citation:
+  type: article
+  title: "Cloudflare R2 Pricing: What You Pay, What Is Free and Where S3 Costs Less"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  issn: "3057-7128"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/cloud/cloudflare-r2-vs-s3-egress-costs-2026"

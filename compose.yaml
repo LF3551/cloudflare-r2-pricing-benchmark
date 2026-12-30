@@ -1,0 +1,15 @@
+# A MinIO-compatible server that stands in for R2. Dummy credentials, bound to localhost only.
+name: r2-pricing-bench
+services:
+  store:
+    image: pgsty/silo:RELEASE.2026-12-16T00-00-00Z
+    command: server /data
+    environment:
+      MINIO_ROOT_USER: dummy-access-key
+      MINIO_ROOT_PASSWORD: dummy-secret-key
+    ports:
+      - "127.0.0.1:19000:9000"
+    volumes:
+      - data:/data
+volumes:
+  data:
